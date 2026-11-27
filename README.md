@@ -6,6 +6,12 @@ normalized PostgreSQL database.
 
 ---
 
+## Demo
+
+https://github.com/user-attachments/assets/4cf3fdbc-3361-4284-9db9-18f984a702b7
+
+---
+
 ## Features
 
 - **Authentication and roles**: sign up and log in with JWT-based authentication and
